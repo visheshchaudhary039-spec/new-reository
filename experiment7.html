@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Navigation Menu</title>
+    <style>
+        body { font-family: Georgia, serif; margin: 16px; }
+        header { display: block; background: lightgray; padding: 12px; text-align: center; }
+        header span { display: inline; color: red; }
+        nav ul { list-style: none; padding: 0; margin: 12px 0; }
+        .inline-block-menu li { display: inline-block; margin-right: 10px; }
+        .inline-block-menu a { display: inline-block; text-decoration: none; padding: 6px 10px; background: lightblue; color: #1a0dab; }
+        .float-menu li { float: left; margin-right: 10px; }
+        .float-menu a { display: block; text-decoration: none; padding: 6px 10px; background: lightgreen; color: #1a0dab; }
+        .clear { clear: both; }
+        footer { margin-top: 20px; border-top: 1px solid #ccc; padding-top: 8px; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <header>My <span>Website</span> Navigation</header>
+    <nav class="inline-block-menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <nav class="float-menu">
+        <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Profile</a></li>
+            <li><a href="#">Messages</a></li>
+            <li><a href="#">Logout</a></li>
+        </ul>
+        <div class="clear"></div>
+    </nav>
+    <footer>
+        <b>Name:</b> Vishesh Kumar | <b>Admission No:</b> 2026B01010384
+    </footer>
+</body>
+</html>
