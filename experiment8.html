@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Student Profile Cards</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f9f9f9; }
+    h2 { text-align: center; margin-bottom: 20px; }
+    .container { display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .card { background: #fff; border-radius: 8px; width: 220px; padding: 16px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    .avatar { width: 70px; height: 70px; background: #007bff; color: #fff; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 20px; font-weight: bold; margin: 0 auto 12px; }
+    .name { font-weight: bold; font-size: 18px; margin-bottom: 4px; }
+    .detail { font-size: 14px; color: #555; margin: 2px 0; }
+    footer { text-align: center; margin-top: 24px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h2>Student Profile Cards</h2>
+  <main class="container">
+    <article class="card">
+      <div class="avatar">VK</div>
+      <div class="name">Vishesh Kumar</div>
+      <div class="detail">B.Tech - CSE</div>
+      <div class="detail">Roll No: 2026B01010384</div>
+      <div class="detail">1st Year</div>
+    </article>
+    <article class="card">
+      <div class="avatar">VM</div>
+      <div class="name">Vishesh Maurya</div>
+      <div class="detail">B.Tech - CSE(AI-ML)</div>
+      <div class="detail">Roll No: 2026B01010334</div>
+      <div class="detail">1st Year</div>
+    </article>
+    <article class="card">
+      <div class="avatar">YS</div>
+      <div class="name">Yuvraj Singh</div>
+      <div class="detail">B.Tech - EEE</div>
+      <div class="detail">Roll No: 2026B01010794</div>
+      <div class="detail">1st Year</div>
+    </article>
+  </main>
+  <footer>
+    <b>Name:</b> Vishesh Kumar | <b>Admission No:</b> 2026B01010384
+  </footer>
+</body>
+</html>
